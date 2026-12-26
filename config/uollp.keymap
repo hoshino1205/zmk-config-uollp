@@ -5,7 +5,7 @@
 / {
 
 	chosen {
-		zmk,physical-layout = &layout4x5x1;
+		zmk,physical-layout = &layout4x5x2;
 	};
 
 	keymap {
