@@ -20,5 +20,168 @@
 				&kp SPACE	&kp BACKSPACE	&kp E	&bootloader	&kp T
 			>;
 		};
+
+		SPECIALCHAR {
+			bindings = <
+			>;
+		};
+
+		ARROW,BT {
+			bindings = <
+			>;
+		};
+
+		FUNC,MACRO {
+			bindings = <
+			>;
+		};
+
+		MOUSE,BL {
+			bindings = <
+			>;
+		};
+
+		BT {
+			bindings = <
+			>;
+		};
+
+		TENKEY {
+			bindings = <
+			>;
+		};
+
+		Others {
+			bindings = <
+			>;
+		};
 	};
+
+    combos {
+        compatible = "zmk,combos";
+
+        BS {
+            bindings = <&kp BACKSPACE>;
+            key-positions = <16 17>;
+        };
+
+        tab {
+            bindings = <&kp TAB>;
+            key-positions = <25 26>;
+        };
+
+        space {
+            bindings = <&kp TAB>;
+            key-positions = <26 27>;
+        };
+
+        grave {
+            bindings = <&kp GRAVE>;
+            key-positions = <15 16>;
+        };
+
+        esc {
+            bindings = <&kp ESC>;
+            key-positions = <8 9>;
+        };
+
+        hyphen {
+            bindings = <&kp MINUS>;
+            key-positions = <7 8>;
+        };
+
+        redo {
+            bindings = <&kp LC(Y)>;
+            key-positions = <23 24>;
+        };
+
+        copy {
+            bindings = <&kp LC(C)>;
+            key-positions = <12 13>;
+        };
+
+        cut {
+            bindings = <&kp LC(X)>;
+            key-positions = <11 12>;
+        };
+
+        paste {
+            bindings = <&kp LC(V)>;
+            key-positions = <22 23>;
+        };
+
+        undo {
+            bindings = <&kp LC(Z)>;
+            key-positions = <13 14>;
+        };
+
+        delete {
+            bindings = <&kp DEL>;
+            key-positions = <17 18>;
+        };
+
+        all {
+            bindings = <&kp LC(A)>;
+            key-positions = <3 4>;
+        };
+    };
+
+    macros {
+        setphrase1: setphrase1 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LANGUAGE_2 &kp LS(S) &kp H &kp O &kp W &kp A &kp N3 &kp N7 &kp N1 &kp N2 &kp N0 &kp N5>;
+            label = "SETPHRASE1";
+        };
+
+        setphrase2: setphrase2 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LANGUAGE_2 &kp H &kp O &kp S &kp H &kp I &kp N &kp O &kp MINUS &kp T &kp A &kp K &kp E &kp S &kp H &kp I &kp LBKT &kp M &kp K &kp I &kp DOT &kp C &kp O &kp DOT &kp J &kp P>;
+            label = "SETPHRASE2";
+        };
+
+        setphrase3: setphrase3 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LANGUAGE_2 &kp H &kp O &kp S &kp H &kp I &kp N &kp O &kp LBKT &kp P &kp T &kp U &kp N &kp E &kp D &kp DOT &kp N &kp E &kp T>;
+            label = "SETPHRASE3";
+        };
+
+        addquotechar: addquotechar {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp HOME &kp LANGUAGE_2 &kp GREATER_THAN &kp HOME &kp DOWN>;
+            label = "ADDQUOTECHAR";
+        };
+
+        AddParenthsis: AddParenthsis {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LANGUAGE_2 &kp ASTERISK &kp LEFT_PARENTHESIS &kp LEFT &kp LANGUAGE_1>;
+            label = "ADDPARENTHSIS";
+        };
+
+        AddBracket: AddBracket {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LANGUAGE_1 &kp RIGHT_BRACKET &kp NON_US_HASH &kp LEFT &kp LANGUAGE_1>;
+            label = "ADDBRACKET";
+        };
+
+        AddDoublequote: AddDoublequote {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LANGUAGE_2 &kp AT &kp AT &kp LEFT &kp LANGUAGE_1>;
+            label = "ADDDOUBLEQUOTE";
+        };
+
+        setphrase4: setphrase4 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LANGUAGE_2 &kp LS(T) &kp LS(T) &kp LS(T) &kp LS(T) &kp T &kp N4 &kp N7 &kp N4 &kp N4 &kp N7 &kp N7 &kp N3 &kp N0 &kp N9>;
+            label = "SETPHRASE4";
+        };
+    };
+
 };
