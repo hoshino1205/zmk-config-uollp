@@ -23,36 +23,64 @@
 
 		SPECIALCHAR {
 			bindings = <
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
 			>;
 		};
 
 		ARROW,BT {
 			bindings = <
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
 			>;
 		};
 
 		FUNC,MACRO {
 			bindings = <
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
 			>;
 		};
 
 		MOUSE,BL {
 			bindings = <
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
 			>;
 		};
 
 		BT {
 			bindings = <
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
 			>;
 		};
 
 		TENKEY {
 			bindings = <
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
 			>;
 		};
 
 		Others {
 			bindings = <
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
+				&none	&none	&none	&none	&none	&none	&none	&none	&none	&none
 			>;
 		};
 	};
